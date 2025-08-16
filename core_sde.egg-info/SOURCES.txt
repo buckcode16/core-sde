@@ -1,0 +1,6 @@
+pyproject.toml
+core_sde.egg-info/PKG-INFO
+core_sde.egg-info/SOURCES.txt
+core_sde.egg-info/dependency_links.txt
+core_sde.egg-info/requires.txt
+core_sde.egg-info/top_level.txt
